@@ -20,4 +20,10 @@
         android:layout_width="match_parent"
         android:layout_height="wrap_content"
         android:text="Ir a personaje" />
+
+    <Button
+        android:id="@+id/botonCalculadora"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Calculadora" />
 </LinearLayout>

@@ -36,6 +36,10 @@ class MainActivity : AppCompatActivity() {
         findViewById<Button>(R.id.botonPersonaje).setOnClickListener {
             dialogoElegir()
         }
+        //Boton 3: la calculadora
+        findViewById<Button>(R.id.botonCalculadora).setOnClickListener {
+            startActivity(Intent(this, CalculadoraActivity::class.java))
+        }
     }
 
     fun dialogoElegir() {
