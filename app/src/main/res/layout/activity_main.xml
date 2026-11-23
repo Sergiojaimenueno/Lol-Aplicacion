@@ -26,4 +26,10 @@
         android:layout_width="match_parent"
         android:layout_height="wrap_content"
         android:text="Calculadora" />
+
+    <Button
+        android:id="@+id/botonConversor"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Conversor de monedas" />
 </LinearLayout>

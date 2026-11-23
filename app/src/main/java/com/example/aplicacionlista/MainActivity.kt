@@ -40,6 +40,10 @@ class MainActivity : AppCompatActivity() {
         findViewById<Button>(R.id.botonCalculadora).setOnClickListener {
             startActivity(Intent(this, CalculadoraActivity::class.java))
         }
+        //Boton 4: el conversor
+        findViewById<Button>(R.id.botonConversor).setOnClickListener {
+            startActivity(Intent(this, ConversorActivity::class.java))
+        }
     }
 
     fun dialogoElegir() {
