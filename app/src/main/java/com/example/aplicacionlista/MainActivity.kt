@@ -3,7 +3,7 @@ package com.example.aplicacionlista
 import android.content.Intent
 import android.os.Bundle
 import android.text.InputType
-import android.widget.Button
+import android.widget.ImageButton
 import android.widget.EditText
 import android.widget.Toast
 import androidx.activity.enableEdgeToEdge
@@ -28,21 +28,25 @@ class MainActivity : AppCompatActivity() {
         }
 
         // Boton 1: abre la lista de campeones
-        findViewById<Button>(R.id.botonLista).setOnClickListener {
+        findViewById<ImageButton>(R.id.botonLista).setOnClickListener {
             startActivity(Intent(this, ListaActivity::class.java))
         }
 
         // Boton 2: pide un numero y abre ese campeon
-        findViewById<Button>(R.id.botonPersonaje).setOnClickListener {
+        findViewById<ImageButton>(R.id.botonPersonaje).setOnClickListener {
             dialogoElegir()
         }
         //Boton 3: la calculadora
-        findViewById<Button>(R.id.botonCalculadora).setOnClickListener {
+        findViewById<ImageButton>(R.id.botonCalculadora).setOnClickListener {
             startActivity(Intent(this, CalculadoraActivity::class.java))
         }
         //Boton 4: el conversor
-        findViewById<Button>(R.id.botonConversor).setOnClickListener {
+        findViewById<ImageButton>(R.id.botonConversor).setOnClickListener {
             startActivity(Intent(this, ConversorActivity::class.java))
+        }
+        //Boton 5: el juego
+        findViewById<ImageButton>(R.id.botonJuego).setOnClickListener {
+            startActivity(Intent(this, JuegoActivity::class.java))
         }
     }
 

@@ -1,0 +1,63 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:padding="16dp"
+    tools:context=".JuegoActivity">
+
+    <TextView
+        android:id="@+id/textTitulo"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Piedra, papel o tijera"
+        android:textSize="24sp" />
+
+    <ImageButton
+        android:id="@+id/botonPiedra"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:contentDescription="piedra"
+        app:srcCompat="@drawable/piedra" />
+
+    <ImageButton
+        android:id="@+id/botonPapel"
+        android:layout_width="match_parent"
+        android:layout_height="122dp"
+        android:contentDescription="papel"
+        app:srcCompat="@drawable/papel" />
+
+    <ImageButton
+        android:id="@+id/botonTijera"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:contentDescription="tijera"
+        app:srcCompat="@drawable/tijera" />
+
+    <TextView
+        android:id="@+id/textJugadas"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="24dp"
+        android:hint="Elige una jugada"
+        android:textSize="18sp" />
+
+    <TextView
+        android:id="@+id/textResultado"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="8dp"
+        android:textSize="24sp" />
+
+    <TextView
+        android:id="@+id/textMarcador"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="16dp"
+        android:text="Yo 0 - 0 Máquina"
+        android:textSize="20sp" />
+
+</LinearLayout>
