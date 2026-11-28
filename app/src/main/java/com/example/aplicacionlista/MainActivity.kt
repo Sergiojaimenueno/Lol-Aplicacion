@@ -27,7 +27,7 @@ class MainActivity : AppCompatActivity() {
             insets
         }
 
-        // Boton 1: abre la lista de campeones
+        // Boton 1: campeones
         findViewById<ImageButton>(R.id.botonLista).setOnClickListener {
             startActivity(Intent(this, ListaActivity::class.java))
         }
@@ -44,9 +44,13 @@ class MainActivity : AppCompatActivity() {
         findViewById<ImageButton>(R.id.botonConversor).setOnClickListener {
             startActivity(Intent(this, ConversorActivity::class.java))
         }
-        //Boton 5: el juego
+        //Boton 5: Piedra papel o tijera
         findViewById<ImageButton>(R.id.botonJuego).setOnClickListener {
-            startActivity(Intent(this, JuegoActivity::class.java))
+            startActivity(Intent(this, PiedraPapelTijera::class.java))
+        }
+        //Boron : dados
+        findViewById<ImageButton>(R.id.botonDados).setOnClickListener {
+            startActivity(Intent(this, DadosActivity::class.java))
         }
     }
 

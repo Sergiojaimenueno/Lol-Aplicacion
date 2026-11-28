@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:layout_margin="16dp"
+    android:gravity="center_horizontal"
+    android:orientation="vertical"
+    tools:context=".DadosActivity">
+
+    <TextView
+        android:id="@+id/textTiulo"
+        android:layout_width="match_parent"
+        android:layout_height="53dp"
+        android:gravity="center"
+        android:text="Lanzar dados"
+        android:textSize="34sp" />
+
+    <EditText
+        android:id="@+id/editNumDados"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:ems="10"
+        android:hint="Número de dados"
+        android:inputType="number"
+        android:textSize="24sp" />
+
+    <Spinner
+        android:id="@+id/spinnerTipoDados"
+        android:layout_width="match_parent"
+        android:layout_height="63dp"
+        android:layout_margin="16dp" />
+
+    <Button
+        android:id="@+id/botonTirar"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_margin="16dp"
+        android:text="Tirar" />
+
+    <TextView
+        android:id="@+id/textResultado"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_margin="16dp"
+        android:text="Resultado"
+        android:textSize="34sp" />
+
+    <TextView
+        android:id="@+id/textSuma"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_margin="24dp"
+        android:hint="Suma"
+        android:textSize="24dp" />
+</LinearLayout>

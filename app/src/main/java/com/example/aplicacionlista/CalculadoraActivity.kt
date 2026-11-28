@@ -44,10 +44,7 @@ class CalculadoraActivity : AppCompatActivity(), View.OnClickListener {
             findViewById(R.id.bSuma),
             findViewById(R.id.bComa),
             findViewById(R.id.bIgual),
-            findViewById(R.id.bSigno),
             findViewById(R.id.Bborrar),
-            findViewById(R.id.bCuadrado)
-
         )
 
         for (i in listaBotones) i.setOnClickListener(this)
@@ -112,15 +109,8 @@ class CalculadoraActivity : AppCompatActivity(), View.OnClickListener {
             R.id.bIgual -> {
                 calc.igual()
             }
-            R.id.bSigno -> {
-                calc.cambiarSigno()
-            }
-
             R.id.Bborrar -> {
                 calc.borrarUltimo()
-            }
-            R.id.bCuadrado -> {
-                calc.elevarCuadrado()
             }
         }
         Log.d("PANTALLA", calc.pantalla())

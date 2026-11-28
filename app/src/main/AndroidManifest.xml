@@ -39,8 +39,12 @@
             android:exported="false"
             android:windowSoftInputMode="adjustResize" />
         <activity
-            android:name=".JuegoActivity"
+            android:name=".PiedraPapelTijera"
             android:exported="false" />
+        <activity
+            android:name=".DadosActivity"
+            android:exported="false"
+            android:windowSoftInputMode="adjustResize" />
     </application>
 
 </manifest>

@@ -10,86 +10,189 @@
     android:padding="16dp"
     tools:context=".MainActivity">
 
-    <ImageButton
-        android:id="@+id/botonLista"
-        android:layout_width="64dp"
-        android:layout_height="64dp"
-        android:layout_marginTop="12dp"
-        android:background="#3C3C3C"
-        android:contentDescription="Ver Lista"
-        android:padding="8dp"
-        android:scaleType="fitCenter"
-        android:tint="#FFFFFF"
-        app:srcCompat="@drawable/icono_lista" />
-
-    <TextView
-        android:layout_width="wrap_content"
+    <LinearLayout
+        android:layout_width="match_parent"
         android:layout_height="wrap_content"
-        android:text="Ver Lista" />
+        android:layout_marginTop="24dp"
+        android:orientation="horizontal">
 
-    <ImageButton
-        android:id="@+id/botonPersonaje"
-        android:layout_width="64dp"
-        android:layout_height="64dp"
-        android:layout_marginTop="12dp"
-        android:contentDescription="Ir a personaje"
-        android:background="#3C3C3C"
-        android:padding="8dp"
-        android:scaleType="fitCenter"
-        app:srcCompat="@drawable/icono_personaje" />
+        <LinearLayout
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:gravity="center"
+            android:orientation="vertical">
 
-    <TextView
-        android:layout_width="wrap_content"
+            <ImageButton
+                android:id="@+id/botonLista"
+                android:layout_width="96dp"
+                android:layout_height="96dp"
+                android:background="#3C3C3C"
+                android:contentDescription="Ver Lista"
+                android:padding="8dp"
+                android:scaleType="fitCenter"
+                app:srcCompat="@drawable/icono_lista"
+                app:tint="#FFFFFF" />
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:fontFamily="sans-serif"
+                android:gravity="center"
+                android:text="Lista"
+                android:textSize="18sp"
+                android:textStyle="bold" />
+        </LinearLayout>
+
+        <LinearLayout
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:gravity="center"
+            android:orientation="vertical">
+
+            <ImageButton
+                android:id="@+id/botonPersonaje"
+                android:layout_width="96dp"
+                android:layout_height="96dp"
+                android:background="#3C3C3C"
+                android:contentDescription="Ir a personaje"
+                android:padding="8dp"
+                android:scaleType="fitCenter"
+                app:srcCompat="@drawable/icono_personaje" />
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:fontFamily="sans-serif"
+                android:gravity="center"
+                android:text="Personaje"
+                android:textSize="18sp"
+                android:textStyle="bold" />
+        </LinearLayout>
+    </LinearLayout>
+
+    <LinearLayout
+        android:layout_width="match_parent"
         android:layout_height="wrap_content"
-        android:text="Ir a personaje" />
+        android:layout_marginTop="24dp"
+        android:orientation="horizontal">
 
-    <ImageButton
-        android:id="@+id/botonCalculadora"
-        android:layout_width="64dp"
-        android:layout_height="64dp"
-        android:layout_marginTop="12dp"
-        android:backgroundTint="@null"
-        android:contentDescription="Calculadora"
-        android:background="#3C3C3C"
-        android:padding="8dp"
-        android:scaleType="fitCenter"
-        app:srcCompat="@drawable/icono_calculadora" />
+        <LinearLayout
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:gravity="center"
+            android:orientation="vertical">
 
-    <TextView
-        android:layout_width="wrap_content"
+            <ImageButton
+                android:id="@+id/botonCalculadora"
+                android:layout_width="96dp"
+                android:layout_height="96dp"
+                android:background="#3C3C3C"
+                android:contentDescription="Calculadora"
+                android:padding="8dp"
+                android:scaleType="fitCenter"
+                app:srcCompat="@drawable/icono_calculadora" />
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:fontFamily="sans-serif"
+                android:gravity="center"
+                android:text="Calculadora"
+                android:textSize="18sp"
+                android:textStyle="bold" />
+        </LinearLayout>
+
+        <LinearLayout
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:gravity="center"
+            android:orientation="vertical">
+
+            <ImageButton
+                android:id="@+id/botonConversor"
+                android:layout_width="96dp"
+                android:layout_height="96dp"
+                android:background="#3C3C3C"
+                android:contentDescription="Conversor de monedas"
+                android:padding="8dp"
+                android:scaleType="fitCenter"
+                app:srcCompat="@drawable/icono_conversor" />
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:fontFamily="sans-serif"
+                android:gravity="center"
+                android:text="Conversor de monedas"
+                android:textSize="18sp"
+                android:textStyle="bold" />
+        </LinearLayout>
+    </LinearLayout>
+
+    <LinearLayout
+        android:layout_width="match_parent"
         android:layout_height="wrap_content"
-        android:text="Calculadora" />
+        android:layout_marginTop="24dp"
+        android:orientation="horizontal">
 
-    <ImageButton
-        android:id="@+id/botonConversor"
-        android:layout_width="64dp"
-        android:layout_height="64dp"
-        android:layout_marginTop="12dp"
-        android:contentDescription="Conversor de monedas"
-        android:background="#3C3C3C"
-        android:padding="8dp"
-        android:scaleType="fitCenter"
-        app:srcCompat="@drawable/icono_conversor" />
+        <LinearLayout
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:gravity="center"
+            android:orientation="vertical">
 
-    <TextView
-        android:layout_width="wrap_content"
-        android:layout_height="wrap_content"
-        android:text="Conversor de monedas" />
+            <ImageButton
+                android:id="@+id/botonJuego"
+                android:layout_width="96dp"
+                android:layout_height="96dp"
+                android:background="#3C3C3C"
+                android:contentDescription="Piedra, Papel o Tijera"
+                android:padding="8dp"
+                android:scaleType="fitCenter"
+                app:srcCompat="@drawable/icono_juego"
+                app:tint="#FFFFFF" />
 
-    <ImageButton
-        android:id="@+id/botonJuego"
-        android:layout_width="64dp"
-        android:layout_height="64dp"
-        android:layout_marginTop="12dp"
-        android:background="#3C3C3C"
-        android:contentDescription="Piedra, Papel o Tijera"
-        android:padding="8dp"
-        android:scaleType="fitCenter"
-        android:tint="#FFFFFF"
-        app:srcCompat="@drawable/icono_juego" />
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:fontFamily="sans-serif"
+                android:gravity="center"
+                android:text="Piedra, Papel o Tijera"
+                android:textSize="18sp"
+                android:textStyle="bold" />
+        </LinearLayout>
 
-    <TextView
-        android:layout_width="wrap_content"
-        android:layout_height="wrap_content"
-        android:text="Piedra, Papel o Tijera" />
+        <LinearLayout
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:gravity="center"
+            android:orientation="vertical">
+
+            <ImageButton
+                android:id="@+id/botonDados"
+                android:layout_width="96dp"
+                android:layout_height="96dp"
+                android:background="#3C3C3C"
+                android:contentDescription="Lanzar dados"
+                android:padding="8dp"
+                android:scaleType="fitCenter"
+                app:srcCompat="@drawable/dado"
+                app:tint="#FFFFFF" />
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:fontFamily="sans-serif"
+                android:gravity="center"
+                android:text="Lanzar dados"
+                android:textSize="18sp"
+                android:textStyle="bold" />
+        </LinearLayout>
+    </LinearLayout>
 </LinearLayout>

@@ -77,25 +77,9 @@ class CalculadoraKotlin {
         operacion = ' '
     }
 
-    fun cambiarSigno() {
-        if (num2.isEmpty()) return          // si no hay número, no hago nada
-        if (num2.startsWith("-")) {         // ¿empieza por "-"? (es negativo)
-            num2 = num2.drop(1)             //   sí: quito el primer carácter → "-85" pasa a "85"
-        } else {                            // no (es positivo)
-            num2 = "-" + num2               //   le pego un "-" delante → "85" pasa a "-85"
-        }
-    }
     fun borrarUltimo(){
         num2 = num2.dropLast(1)
     }
-
-    // x²: multiplica el numero por si mismo
-    fun elevarCuadrado() {
-        if (num2.isEmpty()) return      // si no hay numero, no hago nada
-        val n = num2.toDouble()         // paso el texto a numero
-        num2 = formatear(n * n)         // lo multiplico y lo vuelvo a texto
-    }
-
 
     // Quita el ".0" si el resultado es entero: 5.0 -> "5", 2.5 -> "2.5"
     private fun formatear(numero: Double): String {
