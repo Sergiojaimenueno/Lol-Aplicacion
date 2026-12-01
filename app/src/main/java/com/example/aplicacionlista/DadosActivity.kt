@@ -6,7 +6,6 @@ import android.widget.Button
 import android.widget.EditText
 import android.widget.Spinner
 import android.widget.TextView
-import android.widget.Toast
 import androidx.activity.enableEdgeToEdge
 import androidx.appcompat.app.AppCompatActivity
 import androidx.core.view.ViewCompat
@@ -35,7 +34,8 @@ class DadosActivity : AppCompatActivity() {
         botonTirar.setOnClickListener {
             val numDados = editNumDados.text.toString().toIntOrNull()
             if (numDados == null || numDados < 1) {
-                Toast.makeText(this, "Escribe cuántos dados", Toast.LENGTH_SHORT).show()
+                textResultado.text = "Escribe cuántos dados"
+                textSuma.text = ""
             } else {
                 val caras = spinnerTipoDados.selectedItem as Int
                 var resultados = ""

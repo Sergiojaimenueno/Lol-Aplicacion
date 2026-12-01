@@ -59,8 +59,12 @@ class CalculadoraKotlin {
         // Si falta algún número, no hace nada (antes la app se cerraba)
         if (num1.isEmpty() || num2.isEmpty()) return
 
-        val n1 = num1.toDouble()
-        val n2 = num2.toDouble()
+        // Si algo no es un numero (ej: solo "-"), reinicia en vez de cerrarse
+        val n1 = num1.toDoubleOrNull()
+        val n2 = num2.toDoubleOrNull()
+        if (n1 == null || n2 == null) { limpiar(); return }
+        // Dividir entre 0: reinicia la calculadora
+        if (operacion == '/' && n2 == 0.0) { limpiar(); return }
         Log.d("CLASE CALC", "num1: $n1, num2: $n2")
 
         val resultado = when (operacion) {

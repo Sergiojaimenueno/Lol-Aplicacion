@@ -52,6 +52,10 @@ class MainActivity : AppCompatActivity() {
         findViewById<ImageButton>(R.id.botonDados).setOnClickListener {
             startActivity(Intent(this, DadosActivity::class.java))
         }
+        //Boton 7: Lights Out
+        findViewById<ImageButton>(R.id.botonLuces).setOnClickListener {
+            startActivity(Intent(this, LucesActivity::class.java))
+        }
     }
 
     fun dialogoElegir() {
